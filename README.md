@@ -1,4 +1,4 @@
-# esp32c6-zig bare-metal framework in pure Zig!
+# esp32c6 bare-metal framework in pure Zig!
 
 Boots on the ESP32-C6 (and the `esp-emu` emulator) straight from the mask ROM:
 the ROM loads our image from flash offset 0x0 into HP SRAM and jumps to `_start`.
